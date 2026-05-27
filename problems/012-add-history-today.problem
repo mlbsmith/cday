@@ -1,0 +1,13 @@
+seq=012
+id=012-add-history-today
+kind=app_patch
+chapter=22
+section=input-output
+title=Add history today filter
+concepts=file I/O,history filtering,command arguments
+difficulty=medium
+estimated_minutes=25
+files=src/command.c,src/state.c,src/ui.c,include/state.h
+test=tests/problems/012-add-history-today.sh
+prompt=Modify `cday history --today` so it prints only completion records whose local date is today.
+acceptance=`cday history --today` must include today's completion records and exclude older completion records.

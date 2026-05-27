@@ -1,0 +1,32 @@
+[
+  {
+    "directory": "/Users/mitch/Projects/cday",
+    "command": "cc -std=c99 -Wall -Wextra -pedantic -Werror -Iinclude -c src/main.c -o build/main.o",
+    "file": "src/main.c"
+  },
+  {
+    "directory": "/Users/mitch/Projects/cday",
+    "command": "cc -std=c99 -Wall -Wextra -pedantic -Werror -Iinclude -c src/command.c -o build/command.o",
+    "file": "src/command.c"
+  },
+  {
+    "directory": "/Users/mitch/Projects/cday",
+    "command": "cc -std=c99 -Wall -Wextra -pedantic -Werror -Iinclude -c src/problem.c -o build/problem.o",
+    "file": "src/problem.c"
+  },
+  {
+    "directory": "/Users/mitch/Projects/cday",
+    "command": "cc -std=c99 -Wall -Wextra -pedantic -Werror -Iinclude -c src/runner.c -o build/runner.o",
+    "file": "src/runner.c"
+  },
+  {
+    "directory": "/Users/mitch/Projects/cday",
+    "command": "cc -std=c99 -Wall -Wextra -pedantic -Werror -Iinclude -c src/state.c -o build/state.o",
+    "file": "src/state.c"
+  },
+  {
+    "directory": "/Users/mitch/Projects/cday",
+    "command": "cc -std=c99 -Wall -Wextra -pedantic -Werror -Iinclude -c src/ui.c -o build/ui.o",
+    "file": "src/ui.c"
+  }
+]

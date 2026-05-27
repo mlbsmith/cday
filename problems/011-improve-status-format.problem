@@ -1,0 +1,13 @@
+seq=011
+id=011-improve-status-format
+kind=app_patch
+chapter=9
+section=functions-and-formatting
+title=Improve status format
+concepts=functions,formatted output,stable labels
+difficulty=small
+estimated_minutes=20
+files=src/ui.c,src/state.c,include/ui.h
+test=tests/problems/011-improve-status-format.sh
+prompt=Refine `cday status` so its progress and habit fields are clearer while preserving script-friendly labels.
+acceptance=`cday status` must include stable labels for `Progress`, `Habit today`, and the current problem.

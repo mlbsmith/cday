@@ -1,0 +1,13 @@
+seq=007
+id=007-loop-table
+kind=standalone
+chapter=6
+section=loops
+title=Loop table
+concepts=for,repeated output,simple tables
+difficulty=small
+estimated_minutes=15
+source=work/007-loop-table/solution.c
+test=tests/problems/007-loop-table.sh
+prompt=Write a program that reads a positive limit and prints a table of values from 1 through that limit.
+acceptance=For input `4`, print a header `n square cube`, then rows for 1 through 4 with each number, its square, and its cube separated by single spaces.

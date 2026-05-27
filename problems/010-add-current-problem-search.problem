@@ -1,0 +1,13 @@
+seq=010
+id=010-add-current-problem-search
+kind=app_patch
+chapter=9
+section=functions
+title=Add current problem search
+concepts=functions,arrays,search
+difficulty=small
+estimated_minutes=20
+files=src/command.c,src/problem.c,include/problem.h
+test=tests/problems/010-add-current-problem-search.sh
+prompt=Add a user-facing way to search for a problem by id, backed by a small helper in the problem module.
+acceptance=`cday find 010-add-current-problem-search` must print that problem id and its title.

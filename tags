@@ -1,0 +1,75 @@
+AppContext	include/app.h	/^} AppContext;$/
+CdayState	include/state.h	/^} CdayState;$/
+HistoryStats	include/state.h	/^} HistoryStats;$/
+Mmain	src/main.c	/^int main(int argc, char **argv)$/
+Problem	include/problem.h	/^} Problem;$/
+ProblemKind	include/problem.h	/^} ProblemKind;$/
+add_unique_date	src/state.c	/^static int add_unique_date(char dates[HISTORY_MAX_/
+app_safe_copy	src/main.c	/^int app_safe_copy(char *dest, size_t dest_size, co/
+app_starts_with	src/main.c	/^int app_starts_with(const char *text, const char */
+cday_run	src/main.c	/^int cday_run(int argc, char **argv)$/
+command_check	src/command.c	/^static int command_check(const AppContext *ctx)$/
+command_check_current	src/command.c	/^static int command_check_current(const AppContext /
+command_done	src/command.c	/^static int command_done(const AppContext *ctx, int/
+command_done_current	src/command.c	/^static int command_done_current(const AppContext */
+command_execute	src/command.c	/^int command_execute(int argc, char **argv)$/
+command_history	src/command.c	/^static int command_history(const AppContext *ctx)$/
+command_nag	src/command.c	/^static int command_nag(const AppContext *ctx)$/
+command_next	src/command.c	/^static int command_next(const AppContext *ctx)$/
+command_open	src/command.c	/^static int command_open(const AppContext *ctx)$/
+command_open_current	src/command.c	/^static int command_open_current(const Problem *pro/
+command_sprint	src/command.c	/^static int command_sprint(const AppContext *ctx, i/
+command_status	src/command.c	/^static int command_status(const AppContext *ctx)$/
+command_today	src/command.c	/^static int command_today(const AppContext *ctx)$/
+command_version	src/command.c	/^static int command_version(const AppContext *ctx)$/
+compute_streak	src/state.c	/^static int compute_streak(char dates[HISTORY_MAX_D/
+date_exists	src/state.c	/^static int date_exists(char dates[HISTORY_MAX_DATE/
+digest_app_patch_files	src/runner.c	/^static int digest_app_patch_files(const Problem *p/
+digest_update_byte	src/runner.c	/^static void digest_update_byte(uint64_t *hash, uns/
+digest_update_file	src/runner.c	/^static void digest_update_file(uint64_t *hash, con/
+digest_update_text	src/runner.c	/^static void digest_update_text(uint64_t *hash, con/
+ensure_one_dir	src/state.c	/^static int ensure_one_dir(const char *path)$/
+ensure_solution_file	src/command.c	/^static int ensure_solution_file(const Problem *pro/
+first_edit_target	src/command.c	/^static int first_edit_target(const Problem *proble/
+habit_label	src/ui.c	/^static const char *habit_label(const HistoryStats /
+history_append_completion	src/state.c	/^int history_append_completion(const char *state_di/
+history_get_stats	src/state.c	/^int history_get_stats(const char *state_dir, Histo/
+history_path	src/state.c	/^static int history_path(const char *state_dir, cha/
+history_print	src/state.c	/^int history_print(const char *state_dir, FILE *out/
+init_context	src/command.c	/^static int init_context(AppContext *ctx, int argc,/
+load_state_and_stats	src/command.c	/^static int load_state_and_stats(const AppContext */
+parent_dir	src/command.c	/^static int parent_dir(const char *path, char *out,/
+parse_completion_date	src/state.c	/^static int parse_completion_date(const char *line,/
+parse_positive_int	src/command.c	/^static int parse_positive_int(const char *text, in/
+previous_date	src/state.c	/^static int previous_date(const char *date, char *o/
+print_app_patch_files	src/command.c	/^static void print_app_patch_files(const Problem *p/
+problem_all	src/problem.c	/^const Problem *problem_all(size_t *count)$/
+problem_at_cursor	src/problem.c	/^const Problem *problem_at_cursor(int cursor)$/
+problem_count	src/problem.c	/^size_t problem_count(void)$/
+problem_find_by_id	src/problem.c	/^const Problem *problem_find_by_id(const char *id)$/
+problem_index_by_id	src/problem.c	/^int problem_index_by_id(const char *id)$/
+problem_kind_name	src/problem.c	/^const char *problem_kind_name(ProblemKind kind)$/
+run_app_patch_check	src/runner.c	/^static int run_app_patch_check(const char *state_d/
+run_editor	src/command.c	/^static int run_editor(const char *target)$/
+run_shell	src/runner.c	/^static int run_shell(const char *command)$/
+run_standalone_check	src/runner.c	/^static int run_standalone_check(const char *state_/
+runner_check_problem	src/runner.c	/^int runner_check_problem(const char *state_dir, co/
+runner_compute_digest	src/runner.c	/^int runner_compute_digest(const Problem *problem, /
+set_last_check	src/runner.c	/^static int set_last_check(CdayState *state, const /
+shell_quote	src/command.c	/^static int shell_quote(const char *input, char *ou/
+state_clear_last_check	src/state.c	/^void state_clear_last_check(CdayState *state)$/
+state_ensure_dir	src/state.c	/^int state_ensure_dir(const char *path)$/
+state_file_path	src/state.c	/^static int state_file_path(const char *state_dir, /
+state_init	src/state.c	/^void state_init(CdayState *state)$/
+state_load	src/state.c	/^int state_load(const char *state_dir, CdayState *s/
+state_normalize	src/state.c	/^void state_normalize(CdayState *state)$/
+state_save	src/state.c	/^int state_save(const char *state_dir, const CdaySt/
+state_timestamp_now	src/state.c	/^int state_timestamp_now(char *out, size_t out_size/
+state_today	src/state.c	/^int state_today(char *out, size_t out_size)$/
+strip_newline	src/state.c	/^static void strip_newline(char *text)$/
+ui_print_help	src/ui.c	/^void ui_print_help(FILE *out)$/
+ui_print_nag	src/ui.c	/^void ui_print_nag(FILE *out, const Problem *proble/
+ui_print_no_problem	src/ui.c	/^void ui_print_no_problem(FILE *out)$/
+ui_print_problem_summary	src/ui.c	/^void ui_print_problem_summary(FILE *out, const Pro/
+ui_print_problem_today	src/ui.c	/^void ui_print_problem_today(FILE *out, const Probl/
+ui_print_status	src/ui.c	/^void ui_print_status(FILE *out, const CdayState *s/

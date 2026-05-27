@@ -1,0 +1,13 @@
+seq=008
+id=008-add-version-command
+kind=app_patch
+chapter=5
+section=selection-statements
+title=Add a version command
+concepts=argc,argv,strcmp,selection
+difficulty=small
+estimated_minutes=15
+files=src/command.c,src/ui.c,include/app.h
+test=tests/problems/008-add-version-command.sh
+prompt=Modify cday so `cday version` prints a stable version string and exits successfully.
+acceptance=`cday version` must print exactly `cday 0.1.0` followed by a newline and return success.

@@ -1,0 +1,5 @@
+cursor=10
+active_problem=011-improve-status-format
+last_check_problem=
+last_check_status=
+last_check_digest=

@@ -1,0 +1,13 @@
+seq=002
+id=002-basic-output
+kind=standalone
+chapter=2
+section=c-fundamentals
+title=Basic output
+concepts=multiple printf calls,string literals,escape sequences
+difficulty=micro
+estimated_minutes=8
+source=work/002-basic-output/solution.c
+test=tests/problems/002-basic-output.sh
+prompt=Write a program that uses more than one printf call to produce a precise three-line output.
+acceptance=Standard output must be exactly three lines: line 1 `C day`, line 2 `"practice"`, line 3 is `backslash:` followed by one space and one backslash character. Each line must end with a newline.

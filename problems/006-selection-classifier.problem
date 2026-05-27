@@ -1,0 +1,13 @@
+seq=006
+id=006-selection-classifier
+kind=standalone
+chapter=5
+section=selection-statements
+title=Selection classifier
+concepts=if,else,comparison operators
+difficulty=small
+estimated_minutes=15
+source=work/006-selection-classifier/solution.c
+test=tests/problems/006-selection-classifier.sh
+prompt=Write a program that reads one integer and classifies it as negative, zero, small positive (1 through 9), or large positive (10 or more).
+acceptance=Print exactly one classification line: `negative`, `zero`, `small positive`, or `large positive` for the tested inputs.

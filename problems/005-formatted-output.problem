@@ -1,0 +1,13 @@
+seq=005
+id=005-formatted-output
+kind=standalone
+chapter=3
+section=formatted-output
+title=Formatted output
+concepts=field width,precision,printf conversion specifications
+difficulty=small
+estimated_minutes=12
+source=work/005-formatted-output/solution.c
+test=tests/problems/005-formatted-output.sh
+prompt=Write a program that prints a tiny receipt with aligned columns and fixed two-decimal prices.
+acceptance=Standard output must be exactly four aligned lines: `item        price`, `notebook     2.50`, `pencil       0.75`, and `total        3.25`.

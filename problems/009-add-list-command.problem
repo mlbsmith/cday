@@ -1,0 +1,13 @@
+seq=009
+id=009-add-list-command
+kind=app_patch
+chapter=8
+section=arrays
+title=Add a list command
+concepts=arrays,loops,sequential output
+difficulty=small
+estimated_minutes=20
+files=src/command.c,src/problem.c,src/ui.c,include/problem.h,include/ui.h
+test=tests/problems/009-add-list-command.sh
+prompt=Modify cday so `cday list` prints several upcoming problem ids and titles without changing progress.
+acceptance=`cday list` must read the current cursor and include upcoming problems starting with `009-add-list-command`, including `010-add-current-problem-search` and `011-improve-status-format`, without changing progress.

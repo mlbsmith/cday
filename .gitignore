@@ -1,0 +1,36 @@
+# Build outputs
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.d
+/build/
+/dist/
+
+# Local project binaries
+/cday
+/test_*
+/a.out
+
+# Coverage / profiling
+*.gcno
+*.gcda
+*.gcov
+*.profraw
+*.profdata
+
+# Debug / crash files
+*.dSYM/
+core
+core.*
+
+# Editor / OS files
+.DS_Store
+*.swp
+*.swo
+.vscode/
+.idea/

@@ -1,0 +1,13 @@
+seq=001
+id=001-hello-world
+kind=standalone
+chapter=2
+section=c-fundamentals
+title=Hello, world
+concepts=main,printf,newline,return status
+difficulty=micro
+estimated_minutes=5
+source=work/001-hello-world/solution.c
+test=tests/problems/001-hello-world.sh
+prompt=Write a C program that prints exactly "hello, world" followed by a newline.
+acceptance=Standard output must be exactly one line: `hello, world` followed by a newline. The program must exit successfully.

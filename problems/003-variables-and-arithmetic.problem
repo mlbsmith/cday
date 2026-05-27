@@ -1,0 +1,13 @@
+seq=003
+id=003-variables-and-arithmetic
+kind=standalone
+chapter=2
+section=variables-and-arithmetic
+title=Variables and arithmetic
+concepts=int,assignment,arithmetic expressions
+difficulty=micro
+estimated_minutes=10
+source=work/003-variables-and-arithmetic/solution.c
+test=tests/problems/003-variables-and-arithmetic.sh
+prompt=Write a program that stores a day count in an int, computes the equivalent number of minutes, and prints the required result.
+acceptance=Standard output must be exactly `7 days = 10080 minutes` followed by a newline.

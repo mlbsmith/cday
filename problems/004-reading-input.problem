@@ -1,0 +1,13 @@
+seq=004
+id=004-reading-input
+kind=standalone
+chapter=3
+section=formatted-input
+title=Reading input
+concepts=scanf,integer input,formatted output
+difficulty=small
+estimated_minutes=12
+source=work/004-reading-input/solution.c
+test=tests/problems/004-reading-input.sh
+prompt=Write a program that reads two integers from standard input and prints each value plus their sum using the labels in the test.
+acceptance=For input `8 13`, print `first: 8`, `second: 13`, and `sum: 21` on separate lines. Also handle negative values such as `-5 3`.
